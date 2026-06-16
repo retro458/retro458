@@ -11,25 +11,16 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 ## 🛠️ Tecnologías y Herramientas
 
 ### Backend & Lenguajes
-![C#](https://shields.io)
-![.NET](https://shields.io)
-![TypeScript](https://shields.io)
+<img src="https://shields.io" alt="C#" /> <img src="https://shields.io" alt=".NET" /> <img src="https://shields.io" alt="TypeScript" />
 
 ### Frontend (En crecimiento)
-![Vue.js](https://shields.io)
-![Astro](https://shields.io)
+<img src="https://shields.io" alt="Vue.js" /> <img src="https://shields.io" alt="Astro" />
 
 ### DevOps, Infraestructura & Sistemas
-![Linux](https://shields.io)
-![Fedora](https://shields.io)
-![Arch Linux](https://shields.io)
-![Docker](https://shields.io)
-![Cloudflare](https://shields.io)
+<img src="https://shields.io" alt="Linux" /> <img src="https://shields.io" alt="Fedora" /> <img src="https://shields.io" alt="Arch Linux" /> <img src="https://shields.io" alt="Docker" /> <img src="https://shields.io" alt="Cloudflare" />
 
 ### Bases de Datos
-![Microsoft SQL Server](https://shields.io)
-![PostgreSQL](https://shields.io)
-![Oracle](https://shields.io)
+<img src="https://shields.io" alt="SQL Server" /> <img src="https://shields.io" alt="PostgreSQL" /> <img src="https://shields.io" alt="Oracle" />
 
 ---
 
