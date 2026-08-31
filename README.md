@@ -37,14 +37,6 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 
 ---
 
-## 📊 Estadísticas y Visitas
-
-<!-- Contador de visitas dinámico -->
-![Visitas](https://komarev.com)
-
-![Estadísticas de GitHub](https://vercel.app)
-![Tecnologías más usadas](https://vercel.app)
-
 ---
 
 ## 📬 Conéctate conmigo
