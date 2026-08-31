@@ -48,7 +48,6 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 ---
 
 ## 📬 Conéctate conmigo
-[![LinkedIn](https://shields.io)](www.linkedin.com/in/erick-baudriz-bb9977253)
 [![Correo](https://shields.io)](mailto:bioerick_08@hotmail.com)
 
 <!--
