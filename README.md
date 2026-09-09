@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # ¡Hola! Soy Erick 👋
 
 Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la cultura DevOps. Me apasiona el software libre, la contenedorización y construir soluciones estables. Actualmente estoy expandiendo mis conocimientos en el desarrollo frontend y mejorando mi propio entorno de servidores en casa.
@@ -11,20 +11,20 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 ## 🛠️ Tecnologías y Herramientas
 
 ### Backend & Lenguajes
-<img src="https://shields.io" alt="C#" /> <img src="https://shields.io" alt=".NET" /> <img src="https://shields.io" alt="TypeScript" />
+<img src="https://imglumi.nodesv.com/git/csharp-32px.png" alt="C#" /> <img src="https://imglumi.nodesv.com/git/dotnet-32px.png" alt=".NET" /> <img src="https://imglumi.nodesv.com/git/typescript-32px.png" alt="TypeScript" />
 
-### Frontend (En crecimiento)
-<img src="https://shields.io" alt="Vue.js" /> <img src="https://shields.io" alt="Astro" />
+### Frontend 
+<img src="https://imglumi.nodesv.com/git/vue-32px.png" alt="Vue.js" /> <img src="https://imglumi.nodesv.com/git/astro-32px.png" alt="Astro" />
 
 ### DevOps, Infraestructura & Sistemas
-<img src="https://shields.io" alt="Linux" /> <img src="https://shields.io" alt="Fedora" /> <img src="https://shields.io" alt="Arch Linux" /> <img src="https://shields.io" alt="Docker" /> <img src="https://shields.io" alt="Cloudflare" />
+<img src="https://imglumi.nodesv.com/git/linux-32px.png" alt="Linux" /> <img src="https://imglumi.nodesv.com/git/fedora-32px.png" alt="Fedora" />  <img src="https://imglumi.nodesv.com/git/docker-32px.png" alt="Docker" /> <img src="https://imglumi.nodesv.com/git/cloudflare-32px.png" alt="Cloudflare" />
 
 ### Bases de Datos
 <img src="https://shields.io" alt="SQL Server" /> <img src="https://shields.io" alt="PostgreSQL" /> <img src="https://shields.io" alt="Oracle" />
 
 ---
 
-## 🏠 Mi Homelab (In Progress)
+## 🏠 Mi Homelab
 * 🛠️ **Acceso Seguro:** Gestión de infraestructura local expuesta mediante **Cloudflare Tunnels** y llaves SSH.
 * 📦 **Orquestación:** Despliegue automatizado de servicios internos usando **Docker Compose**.
 * Actualmente tengo corriendo varias APIs en mi servidor propio algunas de proyectos personales o de universidad y otras de clientes que he obtenido como freelance *
@@ -41,7 +41,7 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 
 ## 📬 Conéctate conmigo
 [![Correo](https://shields.io)](mailto:bioerick_08@hotmail.com)
-
+[![LinkedIn](https://shields.io)](www.linkedin.com/in/erick-baudriz-bb9977253)
 <!--
 **retro458/retro458** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
