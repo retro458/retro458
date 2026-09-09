@@ -20,7 +20,7 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 <img src="https://imglumi.nodesv.com/git/linux-32px.png" alt="Linux" /> <img src="https://imglumi.nodesv.com/git/fedora-32px.png" alt="Fedora" />  <img src="https://imglumi.nodesv.com/git/docker-32px.png" alt="Docker" /> <img src="https://imglumi.nodesv.com/git/cloudflare-32px.png" alt="Cloudflare" />
 
 ### Bases de Datos
-<img src="https://shields.io" alt="SQL Server" /> <img src="https://shields.io" alt="PostgreSQL" /> <img src="https://shields.io" alt="Oracle" />
+<img src="https://imglumi.nodesv.com/git/microsoft-sql-server-32px.png" alt="SQL Server" /> <img src="https://imglumi.nodesv.com/git/postgresql-32px.png" alt="PostgreSQL" /> <img src="https://imglumi.nodesv.com/git/oracle-32px.png" alt="Oracle" />
 
 ---
 
@@ -40,8 +40,8 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 ---
 
 ## 📬 Conéctate conmigo
-[![Correo](https://shields.io)](mailto:bioerick_08@hotmail.com)
-[![LinkedIn](https://shields.io)](www.linkedin.com/in/erick-baudriz-bb9977253)
+[![Correo](https://imglumi.nodesv.com/git/microsoft-outlook-32px.png)](mailto:bioerick_08@hotmail.com)
+[![LinkedIn](https://imglumi.nodesv.com/git/linkedin-32px.png)](www.linkedin.com/in/erick-baudriz-bb9977253)
 <!--
 **retro458/retro458** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
