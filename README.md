@@ -31,9 +31,6 @@ Soy un desarrollador enfocado en el backend, la gestión de bases de datos y la 
 
 ---
 
-## 🚀 Proyectos que he construido
-* **Kardex de Inventario** Sistema kardex que construi para llevar el control de entrad y salida, para saber el saldo de productos sistema pensado para contadores y auditores, este sisema lo arme con .net, vue 3 y js, sitio corriendo ya en produccion ![Vistas](https://clutch.cloudpocket.online)*
-* **API Vacunas** Api que construi para una app de vacunas, puedes explorar el proyecto en mi repo ![Vistas](https://github.com/retro458/ApiVacunas)*
 
 ---
 
